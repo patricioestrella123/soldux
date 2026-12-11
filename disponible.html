@@ -1,0 +1,823 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SOLDUX | Productos disponibles</title>
+
+    <meta name="description" content="Descubre los productos disponibles en SOLDUX: cajas de herramientas, maquinaria y cascos de seguridad.">
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        body {
+            background-color: #f4f5f7;
+            font-family: Arial, sans-serif;
+        }
+
+        /* ENCABEZADO */
+
+        .encabezado {
+            background-color: #212529;
+            color: white;
+            padding: 55px 20px;
+            text-align: center;
+        }
+
+        .encabezado h1 {
+            font-weight: bold;
+        }
+
+        /* TITULOS */
+
+        .categoria {
+            margin-top: 45px;
+            margin-bottom: 22px;
+            padding-left: 12px;
+            border-left: 5px solid #ffc107;
+        }
+
+        /* TARJETAS */
+
+        .producto-card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            height: 100%;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+            transition: 0.3s;
+        }
+
+        .producto-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .producto-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: contain;
+            background-color: white;
+            padding: 15px;
+        }
+
+        .precio {
+            color: #c58b00;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        .btn-comprar {
+            background-color: #ffc107;
+            color: #212529;
+            font-weight: bold;
+            border: none;
+        }
+
+        .btn-comprar:hover {
+            background-color: #e0a800;
+        }
+
+        /* CARRITO */
+
+        .offcanvas {
+            max-width: 400px;
+        }
+
+        .carrito-producto {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 12px;
+            margin-bottom: 12px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #212529;
+            color: white;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- MENU DE NAVEGACION -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                SOLDUX
+            </a>
+
+            <div class="d-flex gap-2">
+
+                <a href="index.html" class="btn btn-outline-light">
+                    Inicio
+                </a>
+
+                <!-- BOTON CARRITO -->
+
+                <button class="btn btn-warning position-relative"
+                        type="button"
+                        data-bs-toggle="offcanvas"
+                        data-bs-target="#carrito">
+
+                    🛒 Mi carrito
+
+                    <span id="contadorCarrito"
+                          class="badge bg-danger">
+                        0
+                    </span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ENCABEZADO -->
+
+    <header class="encabezado">
+
+        <div class="container">
+
+            <h1>Productos disponibles</h1>
+
+            <p class="lead">
+                Encuentra las herramientas y equipos que necesitas.
+            </p>
+
+            <p>
+                Calidad, resistencia y soluciones para tu trabajo.
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="container py-4">
+
+
+        <!-- CAJAS DE HERRAMIENTAS -->
+
+        <h2 class="categoria fw-bold">
+            Cajas de herramientas
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- PRODUCTO 1 -->
+
+            <div class="col-md-4">
+
+                <div class="card producto-card">
+
+                    <img src="caha2.jpg"
+                         alt="Caja metálica profesional">
+
+                    <div class="card-body">
+
+                        <h5 class="fw-bold">
+                            Caja metálica profesional
+                        </h5>
+
+                        <p class="text-muted">
+                            Resistente, con compartimentos para organizar herramientas.
+                        </p>
+
+                        <p class="precio">$850 MXN</p>
+
+                        <button class="btn btn-comprar w-100"
+                                onclick="agregarAlCarrito('Caja metálica profesional', 850)">
+                            Comprar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 2 -->
+
+            <div class="col-md-4">
+
+                <div class="card producto-card">
+
+                    <img src="cajah.jpg"
+                         alt="Caja portátil de plástico">
+
+                    <div class="card-body">
+
+                        <h5 class="fw-bold">
+                            Caja portátil de plástico
+                        </h5>
+
+                        <p class="text-muted">
+                            Ligera y práctica para transportar herramientas.
+                        </p>
+
+                        <p class="precio">$450 MXN</p>
+
+                        <button class="btn btn-comprar w-100"
+                                onclick="agregarAlCarrito('Caja portátil de plástico', 450)">
+                            Comprar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 3 -->
+
+            <div class="col-md-4">
+
+                <div class="card producto-card">
+
+                    <img src="caja.jpg"
+                         alt="Maletín de herramientas">
+
+                    <div class="card-body">
+
+                        <h5 class="fw-bold">
+                            Maletín de herramientas
+                        </h5>
+
+                        <p class="text-muted">
+                            Diseño compacto para profesionales y técnicos.
+                        </p>
+
+                        <p class="precio">$1,200 MXN</p>
+
+                        <button class="btn btn-comprar w-100"
+                                onclick="agregarAlCarrito('Maletín de herramientas', 1200)">
+                            Comprar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- MAQUINARIA -->
+
+        <h2 class="categoria fw-bold">
+            Maquinaria
+        </h2>
+
+        <div class="row g-4">
+
+
+            <!-- PRODUCTO 4 -->
+
+            <div class="col-md-4">
+
+                <div class="card producto-card">
+
+                    <img src="tala.jpg"
+                         alt="Taladro eléctrico">
+
+                    <div class="card-body">
+
+                        <h5 class="fw-bold">
+                            Taladro eléctrico
+                        </h5>
+
+                        <p class="text-muted">
+                            Ideal para perforaciones en diferentes materiales.
+                        </p>
+
+                        <p class="precio">$1,500 MXN</p>
+
+                        <button class="btn btn-comprar w-100"
+                                onclick="agregarAlCarrito('Taladro eléctrico', 1500)">
+                            Comprar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 5 -->
+
+            <div class="col-md-4">
+
+                <div class="card producto-card">
+
+                    <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600"
+                         alt="Esmeriladora angular">
+
+                    <div class="card-body">
+
+                        <h5 class="fw-bold">
+                            Esmeriladora angular
+                        </h5>
+
+                        <p class="text-muted">
+                            Para cortar, desbastar y pulir superficies.
+                        </p>
+
+                        <p class="precio">$1,850 MXN</p>
+
+                        <button class="btn btn-comprar w-100"
+                                onclick="agregarAlCarrito('Esmeriladora angular', 1850)">
+                            Comprar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 6 -->
+
+            <div class="col-md-4">
+
+                <div class="card producto-card">
+
+                    <img src="soli.jpg"
+                         alt="Soldadora industrial">
+
+                    <div class="card-body">
+
+                        <h5 class="fw-bold">
+                            Soldadora industrial
+                        </h5>
+
+                        <p class="text-muted">
+                            Equipo para trabajos de soldadura y fabricación.
+                        </p>
+
+                        <p class="precio">$4,500 MXN</p>
+
+                        <button class="btn btn-comprar w-100"
+                                onclick="agregarAlCarrito('Soldadora industrial', 4500)">
+                            Comprar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CASCOS -->
+
+        <h2 class="categoria fw-bold">
+            Cascos de seguridad
+        </h2>
+
+        <div class="row g-4">
+
+
+            <!-- PRODUCTO 7 -->
+
+            <div class="col-md-4">
+
+                <div class="card producto-card">
+
+                    <img src="casco22.jpg"
+                         alt="Casco industrial básico">
+
+                    <div class="card-body">
+
+                        <h5 class="fw-bold">
+                            Casco industrial básico
+                        </h5>
+
+                        <p class="text-muted">
+                            Protección para trabajos de construcción.
+                        </p>
+
+                        <p class="precio">$280 MXN</p>
+
+                        <button class="btn btn-comprar w-100"
+                                onclick="agregarAlCarrito('Casco industrial básico', 280)">
+                            Comprar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 8 -->
+
+            <div class="col-md-4">
+
+                <div class="card producto-card">
+
+                    <img src="casco00.jpg"
+                         alt="Casco con ajuste especial">
+
+                    <div class="card-body">
+
+                        <h5 class="fw-bold">
+                            Casco con ajuste especial
+                        </h5>
+
+                        <p class="text-muted">
+                            Con sistema ajustable para mayor comodidad.
+                        </p>
+
+                        <p class="precio">$420 MXN</p>
+
+                        <button class="btn btn-comprar w-100"
+                                onclick="agregarAlCarrito('Casco con ajuste especial', 420)">
+                            Comprar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 9 -->
+
+            <div class="col-md-4">
+
+                <div class="card producto-card">
+
+                    <img src="casco11.jpg"
+                         alt="Casco profesional">
+
+                    <div class="card-body">
+
+                        <h5 class="fw-bold">
+                            Casco profesional
+                        </h5>
+
+                        <p class="text-muted">
+                            Diseñado para uso industrial y protección laboral.
+                        </p>
+
+                        <p class="precio">$550 MXN</p>
+
+                        <button class="btn btn-comprar w-100"
+                                onclick="agregarAlCarrito('Casco profesional', 550)">
+                            Comprar
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- CARRITO OFFCANVAS -->
+
+    <div class="offcanvas offcanvas-end"
+         tabindex="-1"
+         id="carrito">
+
+        <div class="offcanvas-header bg-dark text-white">
+
+            <h5 class="offcanvas-title">
+                🛒 Mi carrito de compras
+            </h5>
+
+            <button type="button"
+                    class="btn-close btn-close-white"
+                    data-bs-dismiss="offcanvas">
+            </button>
+
+        </div>
+
+
+        <div class="offcanvas-body">
+
+            <div id="productosCarrito">
+
+                <p class="text-muted text-center">
+                    Tu carrito está vacío.
+                </p>
+
+            </div>
+
+            <hr>
+
+            <div class="d-flex justify-content-between">
+
+                <h5>Total:</h5>
+
+                <h5 id="totalCarrito" class="text-success">
+                    $0 MXN
+                </h5>
+
+            </div>
+
+
+            <button class="btn btn-warning w-100 mt-3 fw-bold"
+                    onclick="finalizarCompra()">
+
+                Finalizar compra
+
+            </button>
+
+
+            <button class="btn btn-outline-danger w-100 mt-2"
+                    onclick="vaciarCarrito()">
+
+                Vaciar carrito
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- PIE DE PAGINA -->
+
+    <footer class="text-center py-4 mt-5">
+
+        <h5 class="fw-bold">
+            SOLDUX | Herramientas Industriales
+        </h5>
+
+        <p class="mb-0">
+            Calidad y soluciones para tu trabajo.
+        </p>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT DEL CARRITO -->
+
+    <script>
+
+        let carrito = [];
+
+
+        // AGREGAR PRODUCTOS
+
+        function agregarAlCarrito(nombre, precio) {
+
+            let producto = carrito.find(p => p.nombre === nombre);
+
+            if (producto) {
+
+                producto.cantidad++;
+
+            } else {
+
+                carrito.push({
+                    nombre: nombre,
+                    precio: precio,
+                    cantidad: 1
+                });
+
+            }
+
+            actualizarCarrito();
+
+            let elemento = document.getElementById('carrito');
+
+            let offcanvas =
+                bootstrap.Offcanvas.getOrCreateInstance(elemento);
+
+            offcanvas.show();
+
+        }
+
+
+        // ACTUALIZAR CARRITO
+
+        function actualizarCarrito() {
+
+            let contenedor =
+                document.getElementById('productosCarrito');
+
+            let contador =
+                document.getElementById('contadorCarrito');
+
+            let totalElemento =
+                document.getElementById('totalCarrito');
+
+            contenedor.innerHTML = '';
+
+            let total = 0;
+            let cantidadTotal = 0;
+
+
+            if (carrito.length === 0) {
+
+                contenedor.innerHTML = `
+                    <p class="text-muted text-center">
+                        Tu carrito está vacío.
+                    </p>
+                `;
+
+            }
+
+
+            carrito.forEach((producto, index) => {
+
+                let subtotal =
+                    producto.precio * producto.cantidad;
+
+                total += subtotal;
+
+                cantidadTotal += producto.cantidad;
+
+
+                contenedor.innerHTML += `
+
+                    <div class="carrito-producto">
+
+                        <h6 class="fw-bold">
+                            ${producto.nombre}
+                        </h6>
+
+                        <p class="mb-2">
+                            $${producto.precio.toLocaleString('es-MX')} MXN
+                        </p>
+
+                        <div class="d-flex align-items-center justify-content-between">
+
+                            <div>
+
+                                <button class="btn btn-sm btn-secondary"
+                                        onclick="cambiarCantidad(${index}, -1)">
+                                    -
+                                </button>
+
+                                <span class="mx-2">
+                                    ${producto.cantidad}
+                                </span>
+
+                                <button class="btn btn-sm btn-secondary"
+                                        onclick="cambiarCantidad(${index}, 1)">
+                                    +
+                                </button>
+
+                            </div>
+
+                            <strong>
+                                $${subtotal.toLocaleString('es-MX')}
+                            </strong>
+
+                        </div>
+
+                        <button class="btn btn-sm btn-outline-danger mt-2"
+                                onclick="eliminarProducto(${index})">
+                            Eliminar
+                        </button>
+
+                    </div>
+
+                `;
+
+            });
+
+
+            contador.textContent = cantidadTotal;
+
+            totalElemento.textContent =
+                '$' + total.toLocaleString('es-MX') + ' MXN';
+
+        }
+
+
+        // CAMBIAR CANTIDAD
+
+        function cambiarCantidad(index, cambio) {
+
+            carrito[index].cantidad += cambio;
+
+            if (carrito[index].cantidad <= 0) {
+
+                carrito.splice(index, 1);
+
+            }
+
+            actualizarCarrito();
+
+        }
+
+
+        // ELIMINAR PRODUCTO
+
+        function eliminarProducto(index) {
+
+            carrito.splice(index, 1);
+
+            actualizarCarrito();
+
+        }
+
+
+        // VACIAR CARRITO
+
+        function vaciarCarrito() {
+
+            carrito = [];
+
+            actualizarCarrito();
+
+        }
+
+
+        // FINALIZAR COMPRA POR WHATSAPP
+
+        function finalizarCompra() {
+
+            if (carrito.length === 0) {
+
+                alert('Tu carrito está vacío.');
+
+                return;
+
+            }
+
+            let telefono = '5210000000000';
+
+            let mensaje =
+                'Hola SOLDUX, quiero realizar el siguiente pedido:\n\n';
+
+            carrito.forEach(producto => {
+
+                mensaje +=
+                    producto.nombre +
+                    ' x' + producto.cantidad +
+                    ' - $' +
+                    (producto.precio * producto.cantidad) +
+                    ' MXN\n';
+
+            });
+
+
+            let total = carrito.reduce(
+                (suma, producto) =>
+                    suma + producto.precio * producto.cantidad,
+                0
+            );
+
+
+            mensaje += '\nTotal: $' +
+                total.toLocaleString('es-MX') + ' MXN';
+
+
+            window.open(
+                'https://wa.me/' + telefono +
+                '?text=' + encodeURIComponent(mensaje),
+                '_blank'
+            );
+
+        }
+
+    </script>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

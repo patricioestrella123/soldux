@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto SOLDUX | Cotizaciones e Información de Herramientas Industriales</title>
+
+    <meta name="description" content="Contacta a SOLDUX para solicitar cotizaciones, recibir información sobre herramientas y equipos industriales o resolver dudas sobre nuestros productos y servicios.">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- Menú de navegación responsivo -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-warning sticky-top shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold text-dark" href="inicio.html">SOLDUX</a>
+
+            <button class="navbar-toggler border-0" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto text-uppercase fw-semibold">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="inicio.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="nuestraempresa.html">Nuestra empresa</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="productos.html">Productos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="sucursales.html">Sucursales</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="contacto.html">Contacto</a>
+                    </li>
+
+                    <!-- Carrito de compras -->
+                    <li class="nav-item">
+                        <a href="carrito.html"
+                            class="nav-link text-dark fs-4 ms-lg-3"
+                            aria-label="Carrito de compras">
+                            <i class="bi bi-cart3"></i>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Formulario de contacto -->
+    <section class="formulario-contacto">
+        <div class="container">
+            <div class="formulario-contenido">
+
+                <h2>Contáctanos</h2>
+                        <a href="https://wa.me/5215512345678?text=Hola%20me%20gustaria%20tener%20mas%20informacion%20sobre%20sus%20productos."
+   target="_blank"
+   class="text-success text-decoration-none">
+
+    <i class="bi bi-whatsapp fs-3"></i>
+    WhatsApp
+</a>
+                <p class="texto-intro">
+                    ¿Tienes dudas o necesitas una cotización?
+                    Completa el siguiente formulario y nos pondremos en contacto contigo.
+                </p>
+
+                <form action="#" method="post">
+
+                    <div class="row g-4">
+
+                        <div class="col-md-6">
+                            <label for="nombre" class="form-label">Nombre completo</label>
+                            <input type="text" class="form-control"
+                                id="nombre" name="nombre"
+                                placeholder="Escribe tu nombre" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="empresa" class="form-label">Empresa</label>
+                            <input type="text" class="form-control"
+                                id="empresa" name="empresa"
+                                placeholder="Nombre de tu empresa">
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="email" class="form-label">Correo electrónico</label>
+                            <input type="email" class="form-control"
+                                id="email" name="email"
+                                placeholder="nombre@empresa.com" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="telefono" class="form-label">Teléfono</label>
+                            <input type="tel" class="form-control"
+                                id="telefono" name="telefono"
+                                placeholder="Ej. 55 1234 5678">
+                        </div>
+
+                        <div class="col-12">
+                            <label for="asunto" class="form-label">Motivo de contacto</label>
+
+                            <select class="form-select" id="asunto" name="asunto" required>
+                                <option value="" selected disabled>Selecciona una opción</option>
+                                <option value="productos">Información sobre productos</option>
+                                <option value="cotizacion">Solicitar una cotización</option>
+                                <option value="distribucion">Distribución y ventas</option>
+                                <option value="soporte">Soporte o servicio</option>
+                                <option value="otro">Otro asunto</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+
+                            <textarea class="form-control"
+                                id="mensaje" name="mensaje"
+                                rows="5"
+                                placeholder="Escribe aquí tu mensaje..."
+                                required></textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="form-check">
+
+                                <input class="form-check-input"
+                                    type="checkbox"
+                                    id="privacidad"
+                                    name="privacidad"
+                                    required>
+
+                                <label class="form-check-label" for="privacidad">
+                                    Acepto el tratamiento de mis datos conforme al Aviso de Privacidad.
+                                </label>
+
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-soldux">
+                                Enviar mensaje
+                            </button>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="container-fluid bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+
+                <!-- Primera columna -->
+                <div class="col-md-6">
+                    <h5>SOLDUX</h5>
+                    <p>Herramientas y soluciones industriales en México.</p>
+                </div>
+
+                <!-- Segunda columna -->
+                <div class="col-md-6">
+                    <h5>Redes sociales</h5>
+                    <p>Instagram: SolduxHerramientas_MX</p>
+                    <p>TikTok: SolducH MX</p>
+                </div>
+
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>

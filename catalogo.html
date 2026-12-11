@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo SOLDUX | Herramientas Industriales</title>
+
+    <meta name="description" content="Explora el catálogo SOLDUX con herramientas, maquinaria y equipos industriales. Consulta precios y solicita tus productos.">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <style>
+        .producto-card {
+            height: 100%;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .producto-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+        }
+
+        .producto-card img {
+            height: 210px;
+            object-fit: contain;
+            padding: 15px;
+            background-color: #f8f9fa;
+        }
+
+        .precio {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #b8860b;
+        }
+
+        .btn-comprar {
+            background-color: #ffc107;
+            color: #212529;
+            font-weight: bold;
+        }
+
+        .btn-comprar:hover {
+            background-color: #e0a800;
+            color: #212529;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Menú de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-warning sticky-top shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold text-dark" href="inicio.html">SOLDUX</a>
+
+            <button class="navbar-toggler border-0" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto text-uppercase fw-semibold">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="inicio.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="nuestraempresa.html">Nuestra empresa</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="productos.html">Productos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="catalogo.html">Catálogo</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="sucursales.html">Sucursales</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="contacto.html">Contacto</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="carrito.html" class="nav-link text-dark fs-4 ms-lg-3"
+                            aria-label="Carrito de compras">
+                            <i class="bi bi-cart3"></i>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado del catálogo -->
+    <header class="bg-dark text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-5 fw-bold">CATÁLOGO SOLDUX</h1>
+            <p class="lead">
+                Encuentra las herramientas y equipos que necesitas para tus proyectos.
+            </p>
+        </div>
+    </header>
+
+    <!-- Promoción -->
+    <div class="alert alert-danger text-center fw-bold mb-0">
+        ¡OFERTAS SOLDUX! Consulta nuestros productos y precios.
+    </div>
+
+    <!-- Catálogo de productos -->
+    <main class="container my-5">
+
+        <h2 class="text-center fw-bold mb-2">Nuestros productos</h2>
+
+        <p class="text-center text-secondary mb-5">
+            Calidad y soluciones para construcción, talleres e industria.
+        </p>
+
+        <div class="row g-4">
+
+            <!-- Producto 1 -->
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                <div class="card producto-card shadow-sm">
+                    <img src="taladro.jpg" class="card-img-top" alt="Taladro eléctrico">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Taladro eléctrico</h5>
+                        <p class="card-text">Herramienta para perforar madera, metal y otros materiales.</p>
+                        <p class="precio">$1,250.00 MXN</p>
+                        <a href="contacto.html" class="btn btn-comprar mt-auto">Comprar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                <div class="card producto-card shadow-sm">
+                    <img src="rotomartillo.jpg" class="card-img-top" alt="Rotomartillo industrial">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Rotomartillo</h5>
+                        <p class="card-text">Ideal para perforaciones en concreto y materiales resistentes.</p>
+                        <p class="precio">$2,850.00 MXN</p>
+                        <a href="contacto.html" class="btn btn-comprar mt-auto">Comprar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                <div class="card producto-card shadow-sm">
+                    <img src="esmeril.jpg" class="card-img-top" alt="Esmeril angular">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Esmeril angular</h5>
+                        <p class="card-text">Para cortar, desbastar y pulir diferentes superficies.</p>
+                        <p class="precio">$1,480.00 MXN</p>
+                        <a href="contacto.html" class="btn btn-comprar mt-auto">Comprar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                <div class="card producto-card shadow-sm">
+                    <img src="caja.jpg" class="card-img-top" alt="Caja de herramientas">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Caja de herramientas</h5>
+                        <p class="card-text">Organiza y transporta tus herramientas de trabajo.</p>
+                        <p class="precio">$950.00 MXN</p>
+                        <a href="contacto.html" class="btn btn-comprar mt-auto">Comprar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 5 -->
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                <div class="card producto-card shadow-sm">
+                    <img src="sierra.jpg" class="card-img-top" alt="sierra">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">sierra</h5>
+                        <p class="card-text">Equipo de corte para trabajos industriales y de construcción.</p>
+                        <p class="precio">$380.00 MXN</p>
+                        <a href="contacto.html" class="btn btn-comprar mt-auto">Comprar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 6 -->
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                <div class="card producto-card shadow-sm">
+                    <img src="llave1.jpg" class="card-img-top" alt="Martillo de acero">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">llave española</h5>
+                        <p class="card-text">Herramienta manual resistente para trabajos de construcción.</p>
+                        <p class="precio">$220.00 MXN</p>
+                        <a href="contacto.html" class="btn btn-comprar mt-auto">Comprar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 7 -->
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                <div class="card producto-card shadow-sm">
+                    <img src="maquina.jpg" class="card-img-top" alt="escabadora">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">escabadora</h5>
+                        <p class="card-text">escabadora para construcción.</p>
+                        <p class="precio">$320.00 MXN</p>
+                        <a href="contacto.html" class="btn btn-comprar mt-auto">Comprar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 8 -->
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                <div class="card producto-card shadow-sm">
+                    <img src="Sol.jpg" class="card-img-top" alt="Máquina soldadora">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Máquina soldadora</h5>
+                        <p class="card-text">Equipo para realizar trabajos de soldadura.</p>
+                        <p class="precio">$4,500.00 MXN</p>
+                        <a href="contacto.html" class="btn btn-comprar mt-auto">Comprar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 9 -->
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                <div class="card producto-card shadow-sm">
+                    <img src="Compresor.jpg" class="card-img-top" alt="Compresor de aire">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Compresor de aire</h5>
+                        <p class="card-text">Equipo para suministrar aire comprimido en talleres.</p>
+                        <p class="precio">$3,750.00 MXN</p>
+                        <a href="contacto.html" class="btn btn-comprar mt-auto">Comprar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 10 -->
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                <div class="card producto-card shadow-sm">
+                    <img src="inglesa.jpg" class="card-img-top" alt="Llave inglesa">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Llave inglesa</h5>
+                        <p class="card-text">Herramienta ajustable para trabajos mecánicos y mantenimiento.</p>
+                        <p class="precio">$290.00 MXN</p>
+                        <a href="contacto.html" class="btn btn-comprar mt-auto">Comprar</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="container-fluid bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-6">
+                    <h5>SOLDUX</h5>
+                    <p>Herramientas y soluciones industriales en México.</p>
+                </div>
+
+                <div class="col-md-6">
+                    <h5>Redes sociales</h5>
+                    <p>Instagram: SolduxHerramientas_MX</p>
+                    <p>TikTok: SolducH MX</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
