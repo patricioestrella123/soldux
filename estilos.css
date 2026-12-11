@@ -1,0 +1,165 @@
+:root {
+    --azul-marino: #17212B;
+    --naranja: #F58220;
+    --blanco: #FFFFFF;
+}
+
+/* CONFIGURACION GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #DDDDDD;
+    color: #17212B
+    margin: 0;
+    padding: 0;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: var(--azul-marino);
+    text-align: center;
+    padding: 35px 20px;
+    margin: 0;
+    border-bottom: 5px solid #F58220;
+}
+
+h1 {
+    color: #DDDDDD;
+    margin: 10px;
+    padding: 10px;
+}
+
+.presentacion {
+    color: #DDDDDD);
+    margin: 10px;
+}
+
+/* MENU DE NAVEGACION */
+
+nav {
+    background-color: #F58220;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: #DDDDDD;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    margin: 5px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 20px;
+    border: 1px solid #DDDDDD;
+}
+
+/* TITULOS */
+
+h2 {
+    color: #F58220;
+    font-size: 28px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #17212B;
+}
+
+h3 {
+    color: #17212B;
+    padding: 10px;
+    margin-top: 20px;
+    border-left: 5px solid #DDDDDD;
+}
+
+/* PARRAFOS */
+
+p {
+    color: #17212B;
+    line-height: 1.8;
+    padding: 10px;
+    margin: 15px 0;
+}
+
+/* IMAGENES */
+
+img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    padding: 5px;
+    border: 3px solid #F58220;
+}
+
+/* LISTAS */
+
+ol, ul {
+    color: #17212B;
+    line-height: 2;
+    padding: 15px 45px;
+    margin: 20px 0;
+    border: 2px solid #F58220;
+}
+
+/* TABLAS */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+th {
+    background-color: #17212B;
+    color:#F58220;
+    padding: 15px;
+    border: 2px solid #F58220;
+    text-align: left;
+}
+
+td {
+    color: #17212B;
+    padding: 15px;
+    border: 1px solid #17212B;
+}
+
+tr:nth-child(even) {
+    background-color: #F2F3F5;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #17212B;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 5px solid #F58220;
+}
+
+footer p {
+    color: #DDDDDD;
+    margin: 0;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <meta name="description" content="SOLDUX, empresa de comercialización y distribución de herramientas y equipos industriales en México.">
+</head>
+
+<body>
+
+    <header>
+        
+        
+    </header>
+
+    <nav>
+        <a href="#empresa">Nuestra empresa</a>
+        <a href="productos.html">Productos</a>
+        <a href="#sucursales">Sucursales</a>
+        <a href="https://www.google.com" target="_blank">Google</a>
+    </nav>
+
+    <
+
+        
+
+            
+
+          
+
+        </section>
+
+        <section id="sucursales">
+
+            <h2>Nuestras sucursales</h2>
+
+            <table>
+
+                <tr>
+                    <th>SUCURSAL</th>
+                    <th>TELÉFONO</th>
+                    <th>CORREO</th>
+                </tr>
+
+                <tr>
+                    <td>Monterrey</td>
+                    <td>342785942</td>
+                    <td>correomtr@gmail.</td>
+                </tr>
+
+                <tr>
+                    <td>Ciudad de México</td>
+                    <td>6785437843</td>
+                    <td>correoCDMX@gmail.</td>
+                </tr>
+
+                <tr>
+                    <td>Guadalajara</td>
+                    <td>67398249</td>
+                    <td>correoGDL@gmail.</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>SOLDUX | Herramientas y soluciones industriales en México.</p>
+    </footer>
+
+</body>
+</html>
