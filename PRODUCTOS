@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="estilos.css">
+
+    <meta name="description" content="SOLDUX, empresa de comercialización y distribución de herramientas y equipos industriales en México.">
+</head>
+
+<body>
+
+
+    <nav>
+        <a href="inicio.html">inicio</a>        <a href="nuestraempresa.html">nuestra empresa</a>
+        <a href="productos.html">Productos</a>
+        <a href="sucursales.html">Sucursales</a>
+        <a href="https://www.google.com" target="_blank">contacto</a>
+    </nav>
+
+    <div class="alert alert-danger" role="alert">
+  
+BLACK FRIDAY 
+30% EN ARTICULOS SELECCIONADOS 
+
+</div>
+
+
+        <section id="productos">
+
+            <h2>Nuestros productos</h2>
+
+            <h3>Productos principales</h3>
+
+            <button type="button" class="btn btn-secondary">Secondary</button>
+
+            <ol>
+                <li>Caja de herramientas</li>
+                <li>Maquinaria</li>
+                <li>Casco</li>
+            </ol>
+
+            <img src="herramientas3.jpg" alt="Equipos y herramientas para construcción">    
+            <img src="herramientas4.jpg" alt="Equipos y herramientas para construcción">    
+            <img src="herramientas5.jpg" alt="Equipos y herramientas para construcción">    
+            
+
+            <h3>Herramientas disponibles</h3>
+
+            <ul>
+                <li>Destornillador</li>
+                <li>Martillo</li>
+                <li>Atornillador</li>
+            </ul>
+
+            <img src="herra6.jpg" alt="Equipos y herramientas para construcción">    
+            <img src="herra7.jpg" alt="Equipos y herramientas para construcción">    
+            <img src="herra8.jpg" alt="Equipos y herramientas para construcción">    
+            
+            <button type="button" class="btn btn-secondary">Secondary</button>
+
+        </section>
+
+    
+
+    
+
+<footer class="container-fluid bg-dark text-white py-4 mt-5">
+    <div class="container">
+        <div class="row">
+
+            <!-- Primera columna -->
+            <div class="col-md-6">
+                <h5>SOLDUX</h5>
+                <p>Herramientas y soluciones industriales en México.</p>
+            </div>
+
+            <!-- Segunda columna -->
+            <div class="col-md-6">
+                <h5>Redes sociales</h5>
+                <p>Instagram: SolduxHerramientas_MX</p>
+                <p>TikTok: SolducH MX</p>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo Premium Super VIP de herramientas SOLDUX.">
+    <title>SOLDUX | Premium Super VIP</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f1f1f1;
+            font-family: Arial, sans-serif;
+        }
+
+        .encabezado {
+            background: linear-gradient(120deg, #171717, #454545);
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+            border-bottom: 5px solid #d4af37;
+        }
+
+        .encabezado h1 {
+            color: #d4af37;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .categoria {
+            margin: 45px 0 20px;
+            padding-left: 15px;
+            border-left: 5px solid #d4af37;
+            font-weight: bold;
+        }
+
+        .producto {
+            border: 1px solid #e0c46b;
+            border-radius: 14px;
+            overflow: hidden;
+            height: 100%;
+            transition: 0.3s;
+            box-shadow: 0 4px 12px #00000015;
+        }
+
+        .producto:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 8px 20px #00000025;
+        }
+
+        .producto img {
+            height: 220px;
+            width: 100%;
+            object-fit: contain;
+            padding: 15px;
+            background: white;
+        }
+
+        .vip {
+            background: #d4af37;
+            color: #171717;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .precio {
+            font-size: 24px;
+            color: #a17c12;
+            font-weight: bold;
+        }
+
+        .btn-vip {
+            background: #d4af37;
+            color: #171717;
+            font-weight: bold;
+            border: none;
+        }
+
+        .btn-vip:hover {
+            background: #b89524;
+            color: white;
+        }
+
+        footer {
+            background: #171717;
+            color: white;
+            border-top: 4px solid #d4af37;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">SOLDUX</a>
+            <a href="index.html" class="btn btn-outline-light">Volver al inicio</a>
+        </div>
+    </nav>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+        <div class="container">
+            <span class="vip">COLECCIÓN EXCLUSIVA</span>
+            <h1 class="mt-3">PREMIUM SUPER VIP</h1>
+            <p class="lead">Herramientas de calidad superior para profesionales.</p>
+            <p>Descubre nuestra selección exclusiva SOLDUX.</p>
+        </div>
+    </header>
+
+    <main class="container py-4">
+
+        <!-- DESTORNILLADORES -->
+        <h2 class="categoria">Destornilladores Premium</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card producto">
+                    <img src="TAN.JPG" alt="Destornillador profesional">
+                    <div class="card-body">
+                        <span class="vip">SUPER VIP</span>
+                        <h5 class="mt-3">Destornillador profesional DE ULTIMA TECNOLOGIA ASMR</h5>
+                        <p class="text-muted">Acabado resistente y mango ergonómico para trabajos profesionales.</p>
+                        <p class="precio">$65000000000000000000000000000000000000000000000000000 MXN</p>
+                        <button class="btn btn-vip w-100" onclick="comprar('Destornillador profesional')">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card producto">
+                    <img src="EET.jpg" alt="Juego de destornilladores">
+                    <div class="card-body">
+                        <span class="vip">SUPER VIP</span>
+                        <h5 class="mt-3">Juego de destornilladores de ET </h5>
+                        <p class="text-muted">Kit con diferentes puntas para múltiples aplicaciones.</p>
+                        <p class="precio">$1,2500000000000000000 MXN</p>
+                        <button class="btn btn-vip w-100" onclick="comprar('Juego de destornilladores')">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card producto">
+                    <img src="rubie.jpg" alt="Destornillador de precisión">
+                    <div class="card-body">
+                        <span class="vip">SUPER VIP</span>
+                        <h5 class="mt-3">Destornillador de precisión con incrustacion de rubies rojo sangre de los pawpatrols </h5>
+                        <p class="text-muted">Ideal para componentes pequeños y trabajos detallados.</p>
+                        <p class="precio">$890000000000000000000000000000 MXN</p>
+                        <button class="btn btn-vip w-100" onclick="comprar('Destornillador de precisión')">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- MARTILLOS -->
+        <h2 class="categoria">Martillos Premium</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card producto">
+                    <img src="oro2.jpg" alt="Martillo de oro con piedritas">
+                    <div class="card-body">
+                        <span class="vip">SUPER VIP</span>
+                        <h5 class="mt-3">Martillo de madera prehistorica </h5>
+                        <p class="text-muted">Cabeza de acero resistente para trabajos de construcción.</p>
+                        <p class="precio">$750000000 MXN</p>
+                        <button class="btn btn-vip w-100" onclick="comprar('Martillo de acero')">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card producto">
+                    <img src="azul.jpg" alt="Martillo de goma">
+                    <div class="card-body">
+                        <span class="vip">SUPER VIP</span>
+                        <h5 class="mt-3">Martillo de goma antiguo de vikingos</h5>
+                        <p class="text-muted">Diseñado para trabajos que requieren golpes controlados.</p>
+                        <p class="precio">$580 MXN</p>
+                        <button class="btn btn-vip w-100" onclick="comprar('Martillo de goma')">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card producto">
+                    <img src="cristal.jpg" alt="Martillo profesional">
+                    <div class="card-body">
+                        <span class="vip">SUPER VIP</span>
+                        <h5 class="mt-3">Martillo profesional de vidrio </h5>
+                        <p class="text-muted">Diseño ergonómico para uso frecuente y profesional.</p>
+                        <p class="precio">$980000 MXN</p>
+                        <button class="btn btn-vip w-100" onclick="comprar('Martillo profesional')">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ATORNILLADORES -->
+        <h2 class="categoria">Atornilladores Premium</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card producto">
+                    <img src="oro.jpg" alt="Atornillador eléctrico">
+                    <div class="card-body">
+                        <span class="vip">SUPER VIP</span>
+                        <h5 class="mt-3">Atornillador eléctrico DE ORO </h5>
+                        <p class="text-muted">Práctico equipo eléctrico para colocar y retirar tornillos.</p>
+                        <p class="precio">$2,4500000MXN</p>
+                        <button class="btn btn-vip w-100" onclick="comprar('Atornillador eléctrico')">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card producto">
+                    <img src="dia.jpg" alt="Atornillador inalámbrico">
+                    <div class="card-body">
+                        <span class="vip">SUPER VIP</span>
+                        <h5 class="mt-3">Atornillador inalámbrico con diamantes </h5>
+                        <p class="text-muted">Con batería recargable para trabajar sin cables.</p>
+                        <p class="precio">$3,20000000MXN</p>
+                        <button class="btn btn-vip w-100" onclick="comprar('Atornillador inalámbrico')">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card producto">
+                    <img src="zaf.jpg" alt="Atornillador industrial con zafiros">
+                    <div class="card-body">
+                        <span class="vip">SUPER VIP</span>
+                        <h5 class="mt-3">Atornillador industrial</h5>
+                        <p class="text-muted">Equipo de alto rendimiento para aplicaciones industriales.</p>
+                        <p class="precio">$4,800000000 MXN</p>
+                        <button class="btn btn-vip w-100" onclick="comprar('Atornillador industrial')">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="text-center py-4 mt-5">
+        <h5 class="fw-bold">SOLDUX | PREMIUM SUPER VIP</h5>
+        <p class="mb-0">Herramientas y soluciones industriales de calidad.</p>
+    </footer>
+
+    <!-- FUNCIÓN DE COMPRA -->
+    <script>
+        function comprar(producto) {
+            const telefono = "5210000000000";
+            const mensaje = "Hola, quiero comprar el producto Premium Super VIP: " + producto;
+
+            window.open(
+                "https://wa.me/" + telefono + "?text=" + encodeURIComponent(mensaje),
+                "_blank"
+            );
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

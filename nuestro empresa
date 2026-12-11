@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <meta name="description" content="SOLDUX, empresa de comercialización y distribución de herramientas y equipos industriales en México.">
+</head>
+
+<body>
+
+
+    <nav>
+        <a href="nuestraempresa.html">nuestra empresa</a>
+        <a href="productos.html">Productos</a>
+        <a href="sucursales.html">Sucursales</a>
+        <a href="https://www.google.com" target="_blank">Contacto</a>
+    </nav>
+
+    <main>
+
+        <section id="empresa">
+
+            <h2>¿Quiénes somos?</h2>
+
+            <p>
+                SOLDUX es una empresa enfocada en la comercialización,
+                distribución y asesoría de equipos, maquinaria,
+                herramientas industriales y consumibles en México.
+                Su actividad comercial está orientada principalmente
+                a atender las necesidades de sectores como la construcción,
+                soldadura, mantenimiento y diferentes procesos industriales.
+                Su catálogo de productos contempla herramientas eléctricas,
+                herramientas manuales y equipos especializados para trabajos
+                industriales y de construcción.
+            </p>
+
+            
+            <h3>Nuestra propuesta comercial</h3>
+
+            <p>
+                Entre los productos que se han mencionado de SOLDUX
+                se encuentran taladros, rotomartillos, esmeriles,
+                herramientas manuales y equipos para construcción.
+                Su propuesta comercial consiste en ofrecer soluciones
+                y herramientas para profesionales, empresas y negocios
+                que necesitan equipamiento para realizar sus actividades.
+                Además de vender productos, la empresa busca proporcionar
+                asesoría y desarrollar relaciones comerciales con clientes
+                y distribuidores.
+            </p>
+
+            
+
+        </section>
+
+      
+            
+
+       
+
+    </main>
+
+    <footer>
+        <p>SOLDUX | Herramientas y soluciones industriales en México.</p>
+    </footer>
+
+</body>
+</html>
